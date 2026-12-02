@@ -121,6 +121,8 @@ Ordo keeps notes, projects, tasks and lists in one place. **No Ordo account, no 
 
 **Work together** – Share a single project by link or QR code. Invited people see only that project, can add and edit entries and sign them off with their name and the time. Sharing runs through iCloud and can be stopped at any time.
 
+**Teams** *(new)* – Create a team as a shared space for several projects, calendars and lists. Invite members by link or QR code – everyone uses their own Apple ID. Move existing projects into the team, see who is in, remove members, disband or leave a team. On Android, teams appear in their own section; you can see the members and send the team invitation from the app (teams are created on iPhone, iPad or Mac).
+
 **Locked when you want it** – Face ID / Touch ID on Apple devices, fingerprint, face or screen lock on Android. Single pages such as a diary can be locked as well.
 
 **Reminders and widgets** – Ordo reminds you on the due date; mark the task done or snooze it to tomorrow right from the notification. Home Screen widgets show what is due.
@@ -142,6 +144,7 @@ Ordo keeps notes, projects, tasks and lists in one place. **No Ordo account, no 
 | Databases: table, list, board, calendar | ✓ | ✓ | – | ✓ |
 | Share a project (create invitation) | ✓ | ✓ | – | – |
 | Join a shared project, sign off entries | ✓ | ✓ | – | ✓ |
+| Teams: create, invite, manage members | ✓ | ✓ | – | view, invite |
 | Reminders with “done” / “tomorrow” | ✓ | ✓ | ✓ | ✓ |
 | Widgets | ✓ | – | complication | ✓ |
 | App lock and locked pages | ✓ | ✓ | – | ✓ |

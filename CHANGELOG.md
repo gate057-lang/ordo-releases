@@ -4,6 +4,11 @@ All notable changes to Ordo during the public beta. Android versions are publish
 
 ## Android
 
+### 1.10 – 2026-12-02
+- **Teams:** teams appear in their own section in the page tree.
+- See the members of a team with their status (owner, member, invited).
+- Send the team invitation straight from the app.
+
 ### 1.9 – 2026-11-30
 - **Add sample data** on the empty Today screen and under *Settings → About* – the same eight example pages as on iPhone and iPad.
 - Overdue tasks show a warning icon in addition to the red date.
@@ -32,6 +37,11 @@ All notable changes to Ordo during the public beta. Android versions are publish
 - Fixed the editor toolbar.
 
 ## iPhone, iPad, Mac and Apple Watch (TestFlight)
+
+### Build 202612021032 – 2026-12-02
+- **Teams:** create a team as a shared space for several projects, calendars and lists; *New team* in the sidebar.
+- Invite members by link or QR code – everyone with their own Apple ID.
+- Move existing projects into a team; member list with status, remove members, disband or leave a team.
 
 ### Build 202611292320 – 2026-11-29
 - Safer iCloud sync: correct handling when switching between development and production builds, shared projects keep their sharing.
