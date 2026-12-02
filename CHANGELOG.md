@@ -4,6 +4,11 @@ All notable changes to Ordo during the public beta. Android versions are publish
 
 ## Android
 
+### 1.11 – 2026-12-02
+- **Google Drive as storage (in testing):** choose your own iCloud or your own Google Drive – no Apple ID needed.
+- Ordo keeps one file per page in the folder “Ordo” in your Drive and can only see the files it created itself.
+- *Settings → Storage:* move to Google Drive or back to iCloud at any time; your own pages move completely.
+
 ### 1.10 – 2026-12-02
 - **Teams:** teams appear in their own section in the page tree.
 - See the members of a team with their status (owner, member, invited).
