@@ -189,6 +189,7 @@ Ordo uses the iCloud account of your device. Make sure you are signed in to iClo
 - **Android** signs in to iCloud with your Apple ID through Apple's official CloudKit web services. Ordo never sees your password.
 - **Sharing** uses iCloud sharing: invited people see only the project you share.
 - **No analytics, no ads, no tracking.** App Store privacy label: *Data Not Collected*.
+- **Check it yourself:** the complete sync and data layer is public in [gate057-lang/ordo-sync](https://github.com/gate057-lang/ordo-sync).
 - Privacy policy: [ordo.moducura.de/en/privacy.html](https://ordo.moducura.de/en/privacy.html)
 
 > **Beta note:** TestFlight builds and the Android app use the iCloud *production* environment, so they share the same data. Builds installed directly from Xcode by the developer use a separate development environment.
@@ -225,7 +226,7 @@ The beta is free. After the beta, Ordo is planned as a one-time purchase on the 
 A Windows version is planned.
 
 **Where is the source code?**
-Ordo is developed in a private repository. This public repository contains the releases, documentation and the issue tracker.
+Every part of Ordo that moves your data – the iCloud sync for Apple and Android, the data model and the update check – is published in **[gate057-lang/ordo-sync](https://github.com/gate057-lang/ordo-sync)**, so you can verify that content only goes to your own iCloud. The rest of the app is developed in a private repository.
 
 ---
 
