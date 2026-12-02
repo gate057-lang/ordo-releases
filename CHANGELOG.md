@@ -38,6 +38,9 @@ All notable changes to Ordo during the public beta. Android versions are publish
 
 ## iPhone, iPad, Mac and Apple Watch (TestFlight)
 
+### Build 202612021110 – 2026-12-02
+- **Storage option Google Drive (in testing):** *Settings → Storage → Move to Google Drive*. Ordo keeps one file per page in the folder “Ordo” in your own Drive and can only see its own files. Your pages move completely; you can move back to iCloud at any time.
+
 ### Build 202612021032 – 2026-12-02
 - **Teams:** create a team as a shared space for several projects, calendars and lists; *New team* in the sidebar.
 - Invite members by link or QR code – everyone with their own Apple ID.
