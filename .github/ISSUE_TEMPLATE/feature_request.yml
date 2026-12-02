@@ -1,0 +1,22 @@
+name: Feature idea
+description: Suggest an improvement for Ordo
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      multiple: true
+      options:
+        - All platforms
+        - Android
+        - iPhone / iPad
+        - Mac
+        - Apple Watch
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like Ordo to do, and why would it help you?
+    validations:
+      required: true

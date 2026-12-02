@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Join the TestFlight beta (iPhone, iPad, Mac, Apple Watch)
+    url: https://testflight.apple.com/join/sNMdVPEW
+    about: Install the Apple beta and send feedback directly in TestFlight.
+  - name: Contact the developer
+    url: https://ordo.moducura.de/en/support.html
+    about: Questions that are not a bug report or feature idea.
