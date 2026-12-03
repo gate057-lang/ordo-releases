@@ -2,7 +2,29 @@
 
 All notable changes to Ordo during the public beta. Android versions are published as [releases](https://github.com/gate057-lang/ordo-releases/releases) on this page; Apple builds are distributed through [TestFlight](https://testflight.apple.com/join/sNMdVPEW).
 
+## Windows
+
+### 1.13 – 2026-12-03 (first beta)
+- **Ordo for Windows 10 and 11**, as installers for **x64** and **ARM64** PCs – no admin rights needed.
+- The same features as on Android, iPhone, iPad and Mac: Today view, pages with blocks and Markdown shortcuts, databases as table, list, board and calendar, templates, daily note, backup, reminders.
+- Sign in with your **Apple ID (iCloud)** or your **Google account (Google Drive)**.
+- **Teams across clouds** – create, invite by link or QR code, join, manage members.
+- Look and feel like Ordo on iPad and Mac, light and dark.
+- Not yet on Windows: app lock with Windows Hello and widgets.
+
 ## Android
+
+### 1.13 – 2026-12-03
+- **New look like on iPad and Mac:** Inter typeface, Apple colors, floating toolbars, sidebar like the Finder, segmented controls, grouped settings, smaller switches.
+- Toolbars of pages and editor redesigned; dialogs with macOS-style corners.
+
+### 1.12 – 2026-12-03
+- **Same features as on iPhone, iPad and Mac.**
+- **Teams across clouds:** create a team and invite by link or QR code – works for iCloud and Google Drive, on iPhone, iPad, Mac, Android and Windows. End-to-end encrypted; everyone keeps the team's pages in their own storage.
+- Templates (8), daily note, quick note, “New” menu, context menu on pages, empty trash.
+- Editor: slash menu, all Markdown shortcuts, move blocks, page and callout emoji, full width, remove cover, word counter, duplicate, share as Markdown.
+- Databases: sorting, add/rename/delete fields, new options, choose board/calendar field, totals, swipe to done/delete, move cards, add entry on a calendar day.
+- Settings like on Apple: appearance, accent color, document font, Markdown shortcuts, week start, auto-lock options, backup export/import (same format as iPhone/Mac).
 
 ### 1.11 – 2026-12-02
 - **Google Drive as storage (in testing):** choose your own iCloud or your own Google Drive – no Apple ID needed.

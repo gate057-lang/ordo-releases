@@ -13,6 +13,7 @@ body:
         - iPhone / iPad
         - Mac
         - Apple Watch
+        - Windows
   - type: textarea
     id: idea
     attributes:
