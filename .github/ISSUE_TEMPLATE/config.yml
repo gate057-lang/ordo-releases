@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Ask a question or share an idea (Discussions)
+    url: https://github.com/gate057-lang/ordo-releases/discussions
+    about: Questions, first impressions and ideas – no form needed.
   - name: Join the TestFlight beta (iPhone, iPad, Mac, Apple Watch)
     url: https://testflight.apple.com/join/sNMdVPEW
     about: Install the Apple beta and send feedback directly in TestFlight.

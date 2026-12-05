@@ -282,6 +282,7 @@ Every part of Ordo that moves your data – the iCloud sync for Apple and Androi
 
 Ideas for improvements, things that feel clumsy and design remarks are just as welcome as bugs.
 
+- **Questions, ideas, first impressions:** join the **[Discussions](https://github.com/gate057-lang/ordo-releases/discussions)** – no form needed, just say hello and tell us how Ordo works for you.
 - **Android, Windows and everything else:** [open a bug report or idea](https://github.com/gate057-lang/ordo-releases/issues/new/choose) – the form asks for exactly these three points.
 - **iPhone, iPad, Mac:** send feedback with a screenshot directly in TestFlight (take a screenshot or open TestFlight → Ordo → *Send Beta Feedback*).
 - **Contact:** [support form on ordo.moducura.de](https://ordo.moducura.de/en/support.html)
