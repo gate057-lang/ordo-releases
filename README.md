@@ -25,6 +25,16 @@ Ordo keeps notes, projects, tasks and lists in one place. **No Ordo account, no 
 
 > **New: Ordo for Windows (beta) and a new look on Android.** Ordo 1.13 brings the Windows app for x64 and ARM64 PCs, and Android and Windows now look and feel like Ordo on iPad and Mac. Every platform has the same features, including teams across iCloud and Google Drive.
 
+## 🙋 Beta testers wanted
+
+Ordo is free during the beta and runs on **iPhone, iPad, Mac, Apple Watch, Android and Windows**. I am looking for people who try it in their daily life and tell me what works and what does not.
+
+1. **Install it** – [TestFlight](https://testflight.apple.com/join/sNMdVPEW) (Apple) · [Android APK](https://github.com/gate057-lang/ordo-releases/releases/tag/android-1.13) · [Windows installer](https://github.com/gate057-lang/ordo-releases/releases/tag/windows-1.13)
+2. **Use it for a week** – notes, a project board, a shared team list with a friend.
+3. **Tell me** – [report a bug](https://github.com/gate057-lang/ordo-releases/issues/new/choose) or say hello in the [Discussions](https://github.com/gate057-lang/ordo-releases/discussions).
+
+⭐ **Star this repository** to get notified about new releases – and to help other people find Ordo.
+
 > **Beta status – your feedback counts!** Ordo is in public testing. The Apple apps are distributed through TestFlight, the Android and Windows apps on this page. Please back up anything important. If something breaks, looks odd or could be better, please send a short report – see [Feedback](#feedback-and-support). Every report helps.
 
 ---
