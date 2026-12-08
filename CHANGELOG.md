@@ -4,6 +4,13 @@ All notable changes to Ordo during the public beta. Android versions are publish
 
 ## Windows
 
+### 1.15 – 2026-12-08
+- **Drag-and-drop board:** press and hold a card, then move it within a column (your own order) or to another column; hold it at the edge to scroll on.
+- Move columns via their menu (left/right); card menu with “Move to top” and “Move to bottom”.
+
+### 1.14 – 2026-12-08
+- **Recommend Ordo and send feedback** in Settings → About; a one-time feedback question after three days of use.
+
 ### 1.13 – 2026-12-03 (first beta)
 - **Ordo for Windows 10 and 11**, as installers for **x64** and **ARM64** PCs – no admin rights needed.
 - The same features as on Android, iPhone, iPad and Mac: Today view, pages with blocks and Markdown shortcuts, databases as table, list, board and calendar, templates, daily note, backup, reminders.
@@ -13,6 +20,15 @@ All notable changes to Ordo during the public beta. Android versions are publish
 - Not yet on Windows: app lock with Windows Hello and widgets.
 
 ## Android
+
+### 1.15 – 2026-12-08
+- **Drag-and-drop board:** press and hold a card, then move it within a column (your own order) or to another column.
+- On phones: one column per screen with tabs at the top; hold a dragged card at the edge to switch columns.
+- Move columns via their menu (left/right); long press without moving opens “Move to”, “Move to top” and “Move to bottom”.
+- The new order syncs to iPhone, iPad, Mac and Windows.
+
+### 1.14 – 2026-12-08
+- **Recommend Ordo and send feedback** in Settings → About; a one-time feedback question after three days of use.
 
 ### 1.13 – 2026-12-03
 - **New look like on iPad and Mac:** Inter typeface, Apple colors, floating toolbars, sidebar like the Finder, segmented controls, grouped settings, smaller switches.
@@ -64,6 +80,16 @@ All notable changes to Ordo during the public beta. Android versions are publish
 - Fixed the editor toolbar.
 
 ## iPhone, iPad, Mac and Apple Watch (TestFlight)
+
+### Version 1.1, build 202612081031 – 2026-12-08
+- **Drag-and-drop board:** move cards freely within a column (your own order) and to other columns; drag columns by their header.
+- iPad and Mac: tapping a card opens its details right next to the board.
+- iPhone: one column per screen with tabs; hold a dragged card at the edge to switch columns.
+- Long press without dragging: “Move to”, “Move to top”, “Move to bottom”.
+- Same state as Android 1.15 and Windows 1.15.
+
+### Build 202612080819 – 2026-12-08
+- Recommend Ordo and send feedback in Settings → About; a one-time feedback question after three days of use.
 
 ### Build 202612021110 – 2026-12-02
 - **Storage option Google Drive (in testing):** *Settings → Storage → Move to Google Drive*. Ordo keeps one file per page in the folder “Ordo” in your own Drive and can only see its own files. Your pages move completely; you can move back to iCloud at any time.
