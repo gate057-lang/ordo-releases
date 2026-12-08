@@ -81,9 +81,9 @@ All notable changes to Ordo during the public beta. Android versions are publish
 
 ## iPhone, iPad, Mac and Apple Watch (TestFlight)
 
-### Version 1.1, build 202612081031 – 2026-12-08
+### Version 1.1, build 202612081044 – 2026-12-08
 - **Drag-and-drop board:** move cards freely within a column (your own order) and to other columns; drag columns by their header.
-- iPad and Mac: tapping a card opens its details right next to the board.
+- iPad and Mac: tapping a card opens its details right next to the board; collapse and expand them with the button next to the view switcher (or ⌥⌘I).
 - iPhone: one column per screen with tabs; hold a dragged card at the edge to switch columns.
 - Long press without dragging: “Move to”, “Move to top”, “Move to bottom”.
 - Same state as Android 1.15 and Windows 1.15.
