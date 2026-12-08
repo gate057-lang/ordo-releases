@@ -4,6 +4,11 @@ All notable changes to Ordo during the public beta. Android versions are publish
 
 ## Windows
 
+### 1.16 – 2026-12-08
+- **Easy collections:** a new wizard sets up a collection in three steps – purpose, properties, view – with optional examples.
+- **Set up** button next to the view picker: edit board steps, add, rename, hide and reorder properties, sort entries, show only those not done, hide empty columns.
+- Add a property right from the table (**+ Property**) and a step right on the board (**+ Step**).
+
 ### 1.15 – 2026-12-08
 - **Drag-and-drop board:** press and hold a card, then move it within a column (your own order) or to another column; hold it at the edge to scroll on.
 - Move columns via their menu (left/right); card menu with “Move to top” and “Move to bottom”.
@@ -20,6 +25,12 @@ All notable changes to Ordo during the public beta. Android versions are publish
 - Not yet on Windows: app lock with Windows Hello and widgets.
 
 ## Android
+
+### 1.16 – 2026-12-08
+- **Easy collections:** a new wizard sets up a collection in three steps – purpose, properties, view – with optional examples.
+- **Set up** button next to the view picker: edit board steps, add, rename, hide and reorder properties, sort entries, show only those not done, hide empty columns.
+- Add a property right from the table (**+ Property**) and a step right on the board (**+ Step**).
+- Settings sync to iPhone, iPad, Mac and Windows.
 
 ### 1.15 – 2026-12-08
 - **Drag-and-drop board:** press and hold a card, then move it within a column (your own order) or to another column.
@@ -80,6 +91,13 @@ All notable changes to Ordo during the public beta. Android versions are publish
 - Fixed the editor toolbar.
 
 ## iPhone, iPad, Mac and Apple Watch (TestFlight)
+
+### Version 1.1, build 202612081117 – 2026-12-08
+- **Easy collections:** a new wizard sets up a collection in three steps – purpose, properties, view – with optional examples.
+- **Set up** button next to the view picker: edit board steps, add, rename, hide and reorder properties, sort entries, show only those not done, hide empty columns.
+- Add a property right from the table (**+ Property**) and a step right on the board (**+ Step**).
+- iPhone: Set up opens as a sheet; on iPad and Mac it appears next to the collection.
+- Same state as Android 1.16 and Windows 1.16.
 
 ### Version 1.1, build 202612081044 – 2026-12-08
 - **Drag-and-drop board:** move cards freely within a column (your own order) and to other columns; drag columns by their header.
